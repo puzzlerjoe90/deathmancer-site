@@ -29,6 +29,15 @@ nav?.addEventListener("click", (event) => {
 window.addEventListener("scroll", updateHeaderState, { passive: true });
 updateHeaderState();
 
+window.ml_webform_success_50083576 = () => {
+  const panel = document.querySelector(".ml-subscribe-form-50083576");
+  if (!panel) return;
+  panel.querySelector(".row-form").hidden = true;
+  const confirmation = panel.querySelector(".row-success");
+  confirmation.hidden = false;
+  confirmation.focus();
+};
+
 const characterDialog = document.querySelector("[data-character-dialog]");
 const characterButtons = document.querySelectorAll("[data-character-modal]");
 
@@ -97,6 +106,11 @@ if (characterDialog && characterButtons.length) {
       setText(commander, button.dataset.commander);
       setText(type, button.dataset.type);
       setText(unit, button.dataset.unit);
+      for (const field of ["flavour", "stats", "rules", "tip"]) {
+        const element = characterDialog.querySelector(`[data-character-${field}]`);
+        setText(element, button.dataset[field]);
+        if (field === "flavour" && element) element.parentElement.hidden = !button.dataset.flavour;
+      }
       if (unitPanel) {
         unitPanel.hidden = !button.dataset.unit;
       }

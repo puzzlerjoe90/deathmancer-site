@@ -31,7 +31,7 @@
     content="Living and Undead units aligned to Balthazar in Deathmancer."
   >
   <meta name="twitter:image" content="https://deathmancer.com/assets/images/characters/balthazar-living.jpg">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=20261217">
   <script src="./newsletter.js?v=1" defer></script>
 </head>
 <body class="characters-page">
@@ -49,243 +49,271 @@
     </button>
 
     <nav class="site-nav" id="site-nav" data-nav>
-      <a href="./index.html#what">What is Deathmancer?</a>
-      <a href="./index.html#play">How it plays</a>
+      <a href="./index.html">Home</a>
       <a href="./characters.html">Characters</a>
       <a href="./index.html#rulebook">Rulebook</a>
       <a href="./how-to-play.html">Video / Media</a>
       <a href="./scorekeeper.html">Scorekeeper</a>
-      <a href="./gatekeeper.html">Gatekeeper Prototype</a>
     </nav>
   </header>
 
   <main class="character-page" id="top">
     <section class="character-page-hero">
       <div>
-        <p class="eyebrow">Commander Group</p>
+        <p class="eyebrow">Commander Deck</p>
         <h1>Balthazar</h1>
-        <p class="hero__lede">
-          A Commander line where Living control becomes a Dead Realm army that scales harder with every death.
-        </p>
-        <div class="hero__actions">
-          <a class="button button--ghost" href="./characters.html">All Commanders</a>
-          <a class="button button--ghost" href="./characters-archimedes.html">Archimedes</a>
-        </div>
+        <p class="hero__lede">Cheap summons and growing multipliers, with Living recruits that keep the engine moving.</p>
+        <a class="button button--ghost" href="./characters.html">All Commanders</a>
       </div>
       <figure class="character-page-hero__media">
-        <video
-          src="./assets/video/grief-video.mp4"
-          poster="./assets/images/characters/grief.jpg"
-          autoplay
-          muted
-          loop
-          playsinline
-          aria-label="Animated Grief artwork."
-        ></video>
+        <video src="./assets/video/grief-video.mp4" poster="./assets/images/characters/grief.jpg" controls muted loop playsinline preload="none" aria-label="Animated Grief artwork"></video>
       </figure>
     </section>
 
-    <section class="character-commander" aria-labelledby="balthazar-commander-title">
-      <div class="section__heading">
-        <p class="eyebrow">Commander</p>
-        <h2 id="balthazar-commander-title">Balthazar</h2>
-        <p>Both sides of the Commander are shown here with expanded lore from the current lorebook.</p>
+    <section class="character-commander" aria-labelledby="balthazar-commander">
+      <div class="section__heading"><h2 id="balthazar-commander">Commander</h2></div>
+      <div class="character-grid">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Balthazar" data-type="Living Commander" data-unit="The Ascendant"
+          data-stats="8 SOL &#183; 5 POW" data-rules="Passive: Your Undead cost -1 to summon." data-tip="Summon early to build a large Undead host. The discount stays in play after he falls."
+          data-image="./assets/images/characters/balthazar-living.jpg">
+          <img src="./assets/images/characters/balthazar-living.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Commander</span>
+            <strong>Balthazar</strong>
+            <span class="character-card__action">The Ascendant</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Balthazar" data-type="Undead Commander" data-unit="The Forsaken"
+          data-stats="6 POW &#183; +0.6 MULT" data-rules="Passive: Your Undead cost -1 to summon." data-tip="Summon early to build a large Undead host. The discount stays in play after he falls."
+          data-image="./assets/images/characters/balthazar-undead.jpg">
+          <img src="./assets/images/characters/balthazar-undead.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead Commander</span>
+            <strong>Balthazar</strong>
+            <span class="character-card__action">The Forsaken</span>
+          </span>
+        </button>
       </div>
-      <button class="character-card character-card--button character-card--commander" type="button" data-character-modal data-name="Balthazar - The Ascendant Angel / The Forsaken Angel" data-commander="Balthazar" data-type="Commander / Living / Undead" data-unit="Self-Proclaimed Lord of Hells / Fallen Archdemon" data-known="Living: Turns Living influence into an efficient, expanding grave-engine. Undead: A fearsome Undead presence that continues to command and influence the Living." data-history="*Living - The Ascendant Angel:*&#10;*Why mourn an ending when it can be made to pay interest?*&#10;&#10;Balthazar still dresses for Heaven. The black horns, the scorched wings and the green soul-fire cupped in his hand are unmistakably infernal, yet he wears the remains of angelic ceremony with immaculate care. His coat is cut like a court uniform. A broken halo floats above him as though it were a title he has placed in suspension rather than lost. Even his throne room is arranged as a celestial audience chamber, save that the supplicants kneel facing the wrong direction.&#10;&#10;Before his fall, Balthazar served in the Office of Continuance, where the dead of holy wars were counted, named and released from duty. He became fascinated by the waste. Courage ended. Training vanished.&#10;&#10;Loyalty, so expensive to cultivate in life, was permitted to pass beyond command. He began with a question that sounded almost compassionate: if purpose survives death, why should service not survive with it? The first souls volunteered. The next were persuaded. By the time Archimedes understood the shape of the doctrine, Balthazar had learned to call coercion ascension.&#10;&#10;He is not the strongest of Hell&#x27;s rulers. Malachar has conquered more kingdoms; Azael can inflict cruelties he finds vulgar; Leviathan is older than his ambitions. Balthazar&#x27;s gift is political intelligence. He understands what each tyrant wants to believe about themselves and offers them a place in a system that appears to confirm it. To Belial, the grave is wealth that compounds. To Hunger, it is an endless table. To Grief, it is the possibility of one more return. Every appetite becomes an argument for his throne.&#10;&#10;His Living form is essential to that work. Here he can flatter, recruit, sacrifice and promise. He makes death sound less like loss than promotion. Those who enter his court are given black-edged contracts stating that no service will be wasted. The smallest line, written beneath the signature, explains that Balthazar alone defines waste.&#10;&#10;He calls himself the Ascendant Angel because fallen would concede that Heaven still controls the direction of travel. In his theology he has not descended; he has discovered a second axis of power. Each body spent beneath him becomes another step. Each Undead follower makes the next death more valuable. His enemies call the result a grave-engine. Balthazar calls it proof that the universe has been mismanaging its dead.&#10;&#10;*Undead - The Forsaken Angel:*&#10;*You mistook the death of the author for the end of the argument.*&#10;&#10;Balthazar&#x27;s death was attended by witnesses because he arranged it that way. The blades struck in the centre of his court. His captains watched the soul-fire leave his hand, saw the fine coat collapse around a body suddenly too narrow to fill it and heard Archimedes&#x27; host declare the Ascendant doctrine broken. For one long breath, Hell was silent. Then every grave Balthazar had prepared opened at once.&#10;&#10;What rose no longer resembled the handsome apostate who had made damnation sound like etiquette. The Forsaken Angel is lean as a famine, his skin drawn tight over blackened bone, his wings reduced to ragged memorials. The broken halo remains, but it circles him like an accusation. When he speaks, a second voice follows beneath his own - the collected murmur of those whose deaths financed his return.&#10;&#10;His court found the transformation difficult. Belial disliked being reminded that elegance rots. Azael was delighted. Malachar alone bowed without hesitation, having expected from the beginning that Balthazar would eventually be required to prove his thesis upon himself. He did. Death did not interrupt the grave-engine. It placed its architect inside the machinery.&#10;&#10;From the Dead Realm, Balthazar&#x27;s command becomes less charming and more absolute. He no longer needs to stand among the Living to spend them. Oaths made to his former shape tighten around survivors like wire. The dead gather not simply around him but through him, each revenant extending the reach of a body that should have ended. Killing him made his doctrine visible in its most monstrous form.&#10;&#10;Yet there is a fracture he conceals. The voices beneath his own are not always obedient. Some remember volunteering before the contract changed. Some remember names he ordered erased. When the battlefield is quiet, the Forsaken Angel can be seen turning his ruined head as though listening to a rebellion taking place inside his ribs.&#10;&#10;He is feared above the Circles because he survived what should have invalidated him. He is feared within them because his survival also proved that no follower is merely a follower. Every dead thing carries a memory, and memory is the one resource Balthazar has never entirely controlled." data-closing="" data-image="./assets/images/characters/balthazar-living.jpg">
-        <span class="character-card__duo">
-          <img src="./assets/images/characters/balthazar-living.jpg" alt="Balthazar Living Commander artwork for Deathmancer.">
-          <img src="./assets/images/characters/balthazar-undead.jpg" alt="Balthazar Undead Commander artwork for Deathmancer.">
-        </span>
-        <span class="character-card__body">
-          <span class="character-card__meta"><span>Balthazar</span><span>Commander</span><span>Living / Undead</span></span>
-          <strong>Balthazar</strong>
-          <span class="character-card__action">Open background</span>
-        </span>
-      </button>
     </section>
 
-    <section class="character-commander" aria-labelledby="balthazar-living-title">
-      <div class="section__heading">
-        <p class="eyebrow">Living Realm</p>
-        <h2 id="balthazar-living-title">Living Units</h2>
-      </div>
+    <section class="character-commander" aria-labelledby="balthazar-living">
+      <div class="section__heading"><h2 id="balthazar-living">Living Heroes</h2></div>
       <div class="character-grid">
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Azael, The Despotic" data-commander="Balthazar" data-type="Living" data-unit="Ruler of the Seventh Circle" data-known="Sacrifices Soul for ruthless efficiency and advantage." data-history="*&quot;You have caught my attention. Let us discover how noisily you die.&quot;*&#10;&#10;Most of Hell&#x27;s demonic royalty began as ideas, fashioned from fear, fantasy and cruelty. Given form, they ascended their despotic thrones aeons ago. Not so for Azael. Azael was born a mortal. She is immortalised to this day for the tales of her cruelty.&#10;&#10;The daughter of a village clergyman and physician, Azael grew up contented with some talent and more education than was customary for girls. With her head in a book or scripture, she mostly kept to herself and was somewhat forgotten by the locals as she saw to her daily chores and studies. That is, until she drove the ornamental pointed foot of the altar crucifix into the left eye of her father one morning as he preached to his congregation. Whether taken aback by such an upending change in character - or, more likely, incapacitated by the sacramental wine she had laced with a paralytic from her father&#x27;s medicine cabinet - they found themselves unable to rise as the massacre began. With swift and efficient purpose, the slight and slender young woman methodically parted them from their limbs one at a time as she crafted her sickening effigy.&#10;&#10;It took some time before neighbouring officials eventually learned of her deeds throughout the area and sent local militia to deal with her. She was later burned at the stake for witchcraft, though not before she made an example of the first unsavoury grunt who mistook his responsibility for an opportunity with her.&#10;&#10;With her mortal frame gone, she found herself renewed only to experience fresh pain and torture within the central pit of the Ninth Circle. Rather resourcefully, she eventually clambered her way from the depths of that pit to a not-so-minor rank in the Sixth Circle, unprecedented for a mortal soul. As a magistrate entrusted with examining false prophets, the work taught her how eagerly the frightened surrender to true pain. By the time Balthazar first met her in this life, she had built a vast congregation of her own from the accused, each marked with an unpleasant wound meant to distinguish her disciples. It was an infernal congregation meant to mimic the one she had first maimed in her father&#x27;s church. Balthazar was delighted to recognise what he claimed at once was the final expression of an impulse he had dreamt for her many years before.&#10;&#10;Over the bones of her followers, she rose to claim the court of the Seventh Circle. She now greets her favourites by placing a sharpened nail beneath their chin. Refusal is not permitted. Those who serve her learn to display such injury with gratitude and the walls are hung with embroidered &#x27;ornaments&#x27; of those who failed to please her.&#10;&#10;Balthazar now calls her his cruelest mistress, a title both intimate and valuable to him. Most recognise what her sacrifices have accomplished. He values her willingness to spend her own Soul as readily as she does anyone else&#x27;s. She values his grave-engine because it promises that further pain - and further disciples to torment - will always follow.&#10;&#10;With Wrath now serving at her heel, he is the final clause of every sentence she pronounces. His discipline and merciless efficiency can make her visibly tremble with excitement - and, on occasion, fear. His stillness troubles her almost as much as it does her petitioners. It is fortunate, she tells herself, that he remains a simple weapon, possessing neither appetite nor ambition of his own." data-closing="" data-image="./assets/images/characters/azael.jpg">
-          <img src="./assets/images/characters/azael.jpg" alt="Azael character artwork for Deathmancer.">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Azael" data-type="Living Hero" data-unit="The Despotic"
+          data-stats="6 SOL &#183; 5 POW" data-rules="On Recruit: Lose 1 Soul to gain +2 Score" data-tip="Recovers some of the score spent recruiting him at the cost of staying power."
+          data-image="./assets/images/characters/azael.jpg">
+          <img src="./assets/images/characters/azael.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Azael</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Despotic</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Bane, The Night King" data-commander="Balthazar" data-type="Living" data-unit="Creator of Darkness" data-known="Trades Living lives for hidden knowledge, new options and deeper plans." data-history="*Light reveals the room. Darkness reveals who is willing to sell the candle.*&#10;&#10;No portrait of Bane shows his face. Painters who attempt one eventually darken the canvas until only the crown remains. He ruled first as a mortal king during the Year Without Noon, when ash from a distant mountain held the sun behind a red sky. Bane discovered that fear grew more governable when people could not see who shared it. He ordered every public lamp extinguished, then sold private flames to noble houses in exchange for names, loyalties and children offered as hostages. By winter, the darkness belonged to him more completely than the kingdom ever had.&#10;&#10;His elevation into Hell&#x27;s nobility did not change his methods. The Lanternless Court meets in chambers arranged so that no guest can see the whole room at once. Messages are read by green soul-fire and burned before the bearer leaves. Often the bearer is burned with them. Knowledge, Bane believes, becomes valuable only when fewer people survive to possess it.&#10;&#10;This is the logic behind his sacrifices. He does not kill impulsively. He spends scouts, servants and lesser nobles to uncover the shape of a future advantage, trusting that Balthazar&#x27;s dead will later repay the deficit.&#10;&#10;The exchange is brutal but exact: one life closes, another possibility opens. Even the Archdemon admires the efficiency, though he keeps Scribe&#x27;s Archive far from Bane&#x27;s reach.&#10;&#10;Bane is patient where Azael is theatrical and Hunger immediate. He can wait behind an unlit window for years while a dynasty convinces itself it is safe. Those who pray to him are granted passage through darkness and the ability to see heat where light has failed. In return they lose something bright: the memory of a face, the sound of a loved one&#x27;s laughter, the certainty that dawn will improve them.&#10;&#10;He has one lamp in his private chamber. It is never lit, and no servant has survived asking why. Vissago claims the object bears Bane&#x27;s birth-name beneath its base. If that is true, the Night King has spent centuries ruling every darkness except the one in which he began." data-closing="" data-image="./assets/images/characters/bane.jpg?v=9bd2b62d">
-          <img src="./assets/images/characters/bane.jpg?v=9bd2b62d" alt="Bane character artwork for Deathmancer.">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Bane" data-type="Living Hero" data-unit="The Night King"
+          data-stats="5 SOL &#183; 4 POW" data-rules="On Recruit: (optional) Sacrifice a living hero and Draw 2 cards" data-tip="Trade an expendable Hero for fresh cards and a Fallen." data-flavour="The Night King gives his faithful sight in darkness. What they rarely see is the price they have already paid."
+          data-image="./assets/images/characters/bane.jpg">
+          <img src="./assets/images/characters/bane.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Bane</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Night King</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Belial, The Avarice" data-commander="Balthazar" data-type="Living" data-unit="Duke of Greed" data-known="Finds the precise resource, card or path that produces the desired win." data-history="Belial has catalogued every treasure in the Fourth Circle except the one he actually wants.&#10;&#10;His galleries contain conquered crowns, unspoken confessions sealed in glass and keys to palaces that have long since become dust. He can identify each object by owner, theft and betrayal. Yet the angelic virtues remain beyond purchase: loyalty that does not fear poverty, trust that cannot be collateralised, goodness performed where no witness can reward it. These are the riches that keep him sleepless.&#10;&#10;He serves Balthazar because the grave-engine promises compounding value, but he keeps a second ledger in which the Archdemon himself appears as an asset awaiting the correct moment of acquisition. Corruption walks at his side, never threatening and always offering the small practical compromise that turns another person&#x27;s principle into Belial&#x27;s property." data-closing="" data-image="./assets/images/characters/belial.jpg">
-          <img src="./assets/images/characters/belial.jpg" alt="Belial character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Belial" data-type="Living Hero" data-unit="The Avarice"
+          data-stats="5 SOL &#183; 4 POW" data-rules="On Recruit: Look at your top 3 cards. Keep 1, then shuffle." data-tip="Look for the card that completes your combination rather than relying on a blind draw."
+          data-image="./assets/images/characters/belial.jpg">
+          <img src="./assets/images/characters/belial.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Belial</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Avarice</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Daemon, The Desecrated" data-commander="Balthazar" data-type="Living" data-unit="Hound of Hell" data-known="A lethal priority target whose presence makes the grave scale out of control." data-history="Daemon leaves no clean ground behind him. Grass pales before his claws touch it, wells sour beneath his shadow and burial wards loosen in the earth as though eager to escape.&#10;&#10;He is called a hound, but the title describes function rather than form. Balthazar unleashes him through consecrated places to turn sanctity into future fuel. Every shrine broken and grave opened increases the number of dead things capable of answering the Archdemon later. His destruction looks reckless; its consequences are calculated.&#10;&#10;The court despises his lack of finesse and depends upon the exponential ruin he creates. Even Balthazar keeps him close through necessity rather than affection. Daemon is not another killer. He is the argument that one act of desecration can continue paying dividends long after the claws have moved on." data-closing="" data-image="./assets/images/characters/daemon.jpg">
-          <img src="./assets/images/characters/daemon.jpg" alt="Daemon character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Daemon" data-type="Living Hero" data-unit="The Desecrated"
+          data-stats="3 SOL &#183; 3 POW" data-rules="Passive: All your undead gain 0.3 multiplier" data-tip="Best when you already have several Undead or can build them quickly."
+          data-image="./assets/images/characters/daemon.jpg">
+          <img src="./assets/images/characters/daemon.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Daemon</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Desecrated</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Hunger, The Devourer" data-commander="Balthazar" data-type="Living" data-unit="King of Gluttony" data-known="Deals immediate damage when recruited and disrupts developing plans." data-history="Hunger&#x27;s crown is nailed in place because he once swallowed the first three.&#10;&#10;He has no doctrine, no patience for ceremony and no interest in the politics of appetite. The Third Circle is a banquet without tables, where rain carries grease and the famished devour whatever resembles an ending. Hunger rules because he is the only creature there that can never mistake fullness for completion.&#10;&#10;Balthazar tolerates him for the rarest of infernal virtues: predictability. Hunger weakens whatever is placed before him. Leecher follows to consume the value that remains. Beneath every elaborate sin, Hunger demonstrates the oldest law in Hell - something must be fed, and the powerful prefer to choose who." data-closing="" data-image="./assets/images/characters/hunger.jpg">
-          <img src="./assets/images/characters/hunger.jpg" alt="Hunger character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Hunger" data-type="Living Hero" data-unit="The Devourer"
+          data-stats="3 SOL &#183; 3 POW" data-rules="On Recruit: Deal 3 damage to any Living." data-tip="Use the entry damage to finish a weakened scorer or set up Wrath."
+          data-image="./assets/images/characters/hunger.jpg">
+          <img src="./assets/images/characters/hunger.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Hunger</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Devourer</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Avalon, The Ruinbringer" data-commander="Balthazar" data-type="Living" data-unit="Lost Horseman" data-known="A blunt, high-value Living threat whose arrival signals inevitable ruin." data-history="Avalon is the Horseman who arrived after the Apocalypse was cancelled.&#10;&#10;Without an ending to fulfil, it continued riding. Kingdoms beneath its path did not burn; they lost the conviction that rebuilding would matter. Roads cracked, treaties expired and towers leaned as though remembering their eventual fall.&#10;&#10;Balthazar uses Avalon as steed and omen, a relationship neither wholly controls. The Archdemon directs the reins. The Horseman decides what the destination will no longer be when they arrive." data-closing="" data-image="./assets/images/characters/avalon.jpg">
-          <img src="./assets/images/characters/avalon.jpg" alt="Avalon character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Avalon" data-type="Living Hero" data-unit="The Ruinbringer"
+          data-stats="7 SOL &#183; 5 POW" data-rules="Passive: When an opponent gains score from a card effect, gain the same." data-tip="Punishes opponents who rely on card effects for score."
+          data-image="./assets/images/characters/avalon.jpg">
+          <img src="./assets/images/characters/avalon.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Avalon</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Ruinbringer</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Vissago, The Veiled" data-commander="Balthazar" data-type="Living" data-unit="Adviser Seen in Reflections" data-known="High power and volatile foresight; devastating if allowed to act." data-history="Vissago appears in mirrors a heartbeat before the person he advises enters the room.&#10;&#10;He whispers at councils and rarely offers reasons, only outcomes. Hell&#x27;s rulers tolerate him because his predictions are useful and fear him because usefulness gives him access. Azael broke every mirror in her palace after he smiled in one she was not facing.&#10;&#10;His body is less durable than his reputation. The veil protects an ordinary vulnerability, carefully placed inside extraordinary knowledge. Those who know where to look can end him. Vissago has therefore spent centuries ensuring nobody agrees where he truly stands." data-closing="" data-image="./assets/images/characters/vissago.jpg">
-          <img src="./assets/images/characters/vissago.jpg" alt="Vissago character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Vissago" data-type="Living Hero" data-unit="The Veiled"
+          data-stats="2 SOL &#183; 6 POW" data-rules="" data-tip="A cheap recruit with 6 POW, but only 2 SOL and no triggered ability."
+          data-image="./assets/images/characters/vissago.jpg">
+          <img src="./assets/images/characters/vissago.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Vissago</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Veiled</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Baal, The Profane" data-commander="Balthazar" data-type="Living" data-unit="King of the Unconsecrated" data-known="Applies powerful Living pressure through force and human self-destruction." data-history="Baal has no stable shape because profanity is always borrowed from the sacred thing it opposes.&#10;&#10;In the First Circle, closest to the habits of the Living, he wears the forms imagined by those who fear becoming monstrous. His temples are built from inverted sanctuaries and populated by mortals who insist the corruption was forced upon them.&#10;&#10;Balthazar values Baal as a bridge into Living weakness. He does not need to invent evil. He gives existing resentment a holy object to deface and lets humanity feel original while destroying itself." data-closing="" data-image="./assets/images/characters/baal.jpg">
-          <img src="./assets/images/characters/baal.jpg" alt="Baal character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Baal" data-type="Living Hero" data-unit="The Profane"
+          data-stats="6 SOL &#183; 6 POW" data-rules="" data-tip="A sturdy 6 SOL and 6 POW scorer with no triggered ability."
+          data-image="./assets/images/characters/baal.jpg">
+          <img src="./assets/images/characters/baal.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Baal</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Profane</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Malachar, The Tyrant" data-commander="Balthazar" data-type="Living" data-unit="Tyrant Queen of Hell" data-known="Conquers through formidable power and the endurance to outlast removal." data-history="Malachar has outlived six rebellions, three decapitations and every successor who announced her reign complete.&#10;&#10;She was already ancient when Balthazar began gathering his court. It was Malachar who taught him that conquest is not the taking of a city but the survival of the story in which the city was always destined to be taken. She raised him toward power because she recognised a doctrine capable of extending tyranny beyond the tyrant&#x27;s body.&#10;&#10;Her armour bears repairs in metals from defeated kingdoms. She never conceals the joins. To endure is not to remain untouched; it is to make every failed attempt at removal part of one&#x27;s authority." data-closing="" data-image="./assets/images/characters/malachar.jpg">
-          <img src="./assets/images/characters/malachar.jpg" alt="Malachar character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Malachar" data-type="Living Hero" data-unit="The Tyrant"
+          data-stats="5 SOL &#183; 7 POW" data-rules="" data-tip="A high-POW recruit when you want scoring pressure without a setup condition."
+          data-image="./assets/images/characters/malachar.jpg">
+          <img src="./assets/images/characters/malachar.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Malachar</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Tyrant</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Leviathan, The Unending" data-commander="Balthazar" data-type="Living" data-unit="The Archdemon&#x27;s Ancient Pet" data-known="Survives destruction and makes endings negotiable." data-history="Leviathan is not a monster beneath the sea. It is the sea when it decides that the shore was temporary.&#10;&#10;Its body cannot be viewed whole. Sailors see an eye beneath one horizon, a spine beneath another and mistake the distance between them for geography. Balthazar calls it pet because ownership makes terror sound domestic.&#10;&#10;What he truly values is the lesson it embodies. Harpoons break, coastlines move and drowning cities become reefs, yet Leviathan remains. The creature is an argument older than the grave-engine: an ending may be merely the point beyond which the observer cannot continue watching." data-closing="" data-image="./assets/images/characters/leviathan.jpg">
-          <img src="./assets/images/characters/leviathan.jpg" alt="Leviathan character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Leviathan" data-type="Living Hero" data-unit="The Unending"
+          data-stats="5 SOL &#183; 5 POW" data-rules="Passive: Survive being destroyed with 1 SOL, once." data-tip="Useful when you need a scorer that can weather a lethal hit once."
+          data-image="./assets/images/characters/leviathan.jpg">
+          <img src="./assets/images/characters/leviathan.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Living</span></span>
+            <span class="character-card__meta">Living Hero</span>
             <strong>Leviathan</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Unending</span>
           </span>
         </button>
       </div>
     </section>
 
-    <section class="character-commander" aria-labelledby="balthazar-undead-title">
-      <div class="section__heading">
-        <p class="eyebrow">Dead Realm</p>
-        <h2 id="balthazar-undead-title">Undead Units</h2>
-      </div>
+    <section class="character-commander" aria-labelledby="balthazar-undead">
+      <div class="section__heading"><h2 id="balthazar-undead">Undead</h2></div>
       <div class="character-grid">
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Wailer, Prideful Revenant" data-commander="Balthazar" data-type="Undead" data-unit="Demon of Pride&#x27;s First Gate" data-known="Its opening cry wounds every Living hero before the greater host arrives." data-history="*If all must suffer, let all know who made them listen.*&#10;&#10;Before it was Wailer, the revenant maintained a choir of four hundred voices whose only permitted subject was its beauty. The noble&#x27;s old name has been removed from every infernal record, which would once have been the cruelest punishment imaginable. In life it commissioned statues larger than houses and mirrors backed with silver taken from famine stores. Admiration became a tax. Silence became treason. When the choir finally refused to sing, the noble ordered their tongues cut out and discovered, too late, that worship produced by terror has a very short echo.&#10;&#10;In death, pride became sound without music. Wailer&#x27;s mouth opens wider than the face containing it, and its cry rolls through the Second Circle like a cathedral bell rung beneath the ground. Those who hear it do not simply feel pain. They become conscious of being seen in pain. Soldiers hide wounds from healers.&#10;&#10;Leaders refuse to retreat. The frightened pretend not to be frightened until the whole formation breaks beneath the effort of appearing unbroken. Balthazar calls Wailer before any other Undead because pride is the first gate of his grave-engine. A soul must believe itself exceptional before it can be persuaded that ordinary consequence will not apply. Once the cry has sounded, every Living hero is invited to suffer privately, compare themselves to their allies and mistake isolation for dignity.&#10;&#10;Wailer chooses no victim. Selection would imply that someone else deserved less attention. Its anguish is democratic only because its vanity demands an entire battlefield as audience.&#10;&#10;Dawn is its natural enemy. At Ilyon she answered the cry by making the wounded visible to one another, turning shame into mutual care. Wailer has never forgiven that humiliation. It can tolerate weapons, prayer and even banishment. What it cannot endure is a crowd that hears it and chooses to look after someone else." data-closing="" data-image="./assets/images/characters/wailer.jpg">
-          <img src="./assets/images/characters/wailer.jpg" alt="Wailer character artwork for Deathmancer.">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Wailer" data-type="Auto-Summon" data-unit="Prideful Revenant"
+          data-stats="+0.4 MULT &#183; 3 ATK" data-rules="Ability: Deal 4 damage to all living heroes" data-tip="Most effective when the opposing Living board has more to lose than yours."
+          data-image="./assets/images/characters/wailer.jpg">
+          <img src="./assets/images/characters/wailer.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
+            <span class="character-card__meta">Auto-Summon</span>
             <strong>Wailer</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">Prideful Revenant</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Abyss, Herald of Dark" data-commander="Balthazar" data-type="Undead" data-unit="Ancient Guard of Hell&#x27;s Lowest Reaches" data-known="Advances Balthazar&#x27;s cause without consuming the host&#x27;s immediate action." data-history="*There is always farther down.*&#10;&#10;Abyss is not the darkness at the bottom of Hell. It is the thing sent upward to announce that the bottom has moved. The Herald predates the crowns of the Circles and recognises none of them. Its black mantle has been patched with burial cloth from kingdoms whose names no living scholar can pronounce. The pale face set upon it is not a skull, though it resembles one. It is a mask carved from the last piece of stone removed whenever Hell makes room for a deeper chamber.&#10;&#10;Abyss rarely attacks. It arrives, inclines its crowned head and points downward. Shadows lengthen toward that gesture even when the light comes from below. Those who witness it experience the same private certainty: whatever punishment, grief or corruption they have imagined, there remains beneath it a more exact form prepared specifically for them.&#10;&#10;Balthazar uses the Herald as both messenger and pressure. Abyss does not need to spend the host&#x27;s violence to advance his designs. Its presence alone converts hesitation into momentum. Cities surrender.&#10;&#10;Guards abandon posts. The damned volunteer information in the hope that disclosure will prove there is nowhere further for them to fall. They are always wrong. Even the infernal court observes certain courtesies around it. Azael will not permit Abyss behind her throne. Belial refuses to bargain with anything whose holdings cannot be inventoried. Sloth appears not to care, but the mud of the Fifth Circle stills whenever the Herald passes. Balthazar claims dominion over Abyss in public and addresses it as honoured envoy in private.&#10;&#10;It is said the Herald speaks one word. No two listeners report the same word, only that it named a depth they had concealed from themselves. Archimedes has ordered his captains not to answer. The Abyss is most dangerous when mistaken for a conversation." data-closing="" data-image="./assets/images/characters/abyss.jpg">
-          <img src="./assets/images/characters/abyss.jpg" alt="Abyss character artwork for Deathmancer.">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Agony" data-type="Undead" data-unit="Pits of Anguish"
+          data-stats="+0.3 MULT &#183; 3 ATK" data-rules="On Summon: Neither player may heal until the end of next turn." data-tip="Summon before the enemy has a chance to heal a damaged board."
+          data-image="./assets/images/characters/agony.jpg">
+          <img src="./assets/images/characters/agony.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
-            <strong>Abyss</strong>
-            <span class="character-card__action">Open background</span>
-          </span>
-        </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Grief, Anguished Lover" data-commander="Balthazar" data-type="Undead" data-unit="Fallen Goddess of Mourning" data-known="Makes every new Undead presence deepen the power of Balthazar&#x27;s host." data-history="*If I gather enough of the dead, one of them must remember loving me.*&#10;&#10;In the palace gardens of her father&#x27;s kingdom, Grief planted a white rose for every soldier who failed to return from war. The people called it compassion. The gardeners knew it was accounting.&#10;&#10;She had been a fair and favoured princess, praised for devotion to crown and country. The praise taught her a dangerous lesson: that goodness was a property she owned, and therefore anything she desired must become good by belonging to her. When she fell in love with a roguish stable-boy named Alin, she mistook fascination for mutual devotion. Alin was fond of her, perhaps even tender, but he would not become another ornament of the court. Her father had him killed before refusal could become scandal.&#10;&#10;The princess mourned before the whole kingdom. Bells rang. The white roses were uprooted and replaced with black briar. Then mourning became entitlement. She prayed not to Heaven but to the Horseman Death, promising every future grave in her father&#x27;s lands if one particular body were returned. Death accepted the bargain with the precision of old powers: Alin rose, but without desire, refusal or any part of himself capable of loving her freely.&#10;&#10;For a time she called this mercy. She dressed the revenant, danced with it and seated it beside her throne. When its empty eyes failed to adore her, she began raising others in the hope that some fragment of Alin had been divided among the dead. Each new Undead received one of his names. Each failed to answer correctly. Her kingdom became a court of substitutes until the living fled and the princess was left ruling only attempts.&#10;&#10;Balthazar found her in the thorn garden and understood her immediately. No army grows faster than one convinced the next corpse may contain what it has lost. Under his command, every Undead that enters the field gives Grief another memory to reopen and another reason to make loss compound.&#10;&#10;The truth she cannot endure is whispered among Grave&#x27;s keepers: the first revenant did recover a sliver of will and used it to escape. Somewhere beyond her court, Alin may still exist as a dead man running from the woman who calls possession love. Grief&#x27;s black birds search every battlefield for him. When they return empty-beaked, the briars flower." data-closing="" data-image="./assets/images/characters/grief.jpg">
-          <img src="./assets/images/characters/grief.jpg" alt="Grief character artwork for Deathmancer.">
-          <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
-            <strong>Grief</strong>
-            <span class="character-card__action">Open background</span>
-          </span>
-        </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Leecher, Soul Stealer" data-commander="Balthazar" data-type="Undead" data-unit="Hunger&#x27;s First Feeder" data-known="Steals hard-won progress and feeds it directly into Balthazar&#x27;s engine." data-history="*Keep the wound. I came for the part that made it worthwhile.*&#10;&#10;Leecher does not eat flesh until it has tasted what the flesh was proud of. It prowls the banquet trenches of the Third Circle beneath Hunger&#x27;s table, thin-limbed and swollen-throated, waiting for scraps no other demon can digest: satisfaction, earned advantage, the private warmth of having done enough. Its tongue can pass through armour without marking metal. What it draws out is not blood, but the sense that effort belonged to the one who made it.&#10;&#10;Victims survive the feeding. This is important. A dead hero cannot appreciate the insult. Leecher leaves them standing with the knowledge that something won through discipline, sacrifice or courage is now nourishing the enemy. Their achievements feel counterfeit in their own hands. Balthazar&#x27;s score rises while theirs diminishes, and the parasite chatters in borrowed voices about fairness.&#10;&#10;Hunger keeps Leecher on a chain hammered from banquet silver. The restraint is ceremonial; both know the creature could slip through any link wide enough to admit envy. It remains because the Third Circle never empties. Hunger provides quantity. Leecher prefers quality - the single bright mouthful taken from someone who believed themselves secure.&#10;&#10;Among Hell&#x27;s nobles it is treated with disgust, but disgust has never prevented employment. Belial rents it to soften rivals before negotiations. Azael lets it feed on petitioners who appear too pleased with surviving her audience. Balthazar values it because theft is the purest demonstration of his doctrine: power need not be created if ownership can be reassigned.&#10;&#10;Choir confounds the creature. A victory held in common has no single throat from which to draw, and a hundred voices can replace the note it steals. For this reason Leecher circles the faithful dead without feeding, furious at a meal that refuses to belong to anyone alone." data-closing="" data-image="./assets/images/characters/leecher.jpg">
-          <img src="./assets/images/characters/leecher.jpg" alt="Leecher character artwork for Deathmancer.">
-          <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
-            <strong>Leecher</strong>
-            <span class="character-card__action">Open background</span>
-          </span>
-        </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Woe Is Me, Pitiful Spectre" data-commander="Balthazar" data-type="Undead" data-unit="Demon of Weaponised Grievance" data-known="Cripples the opponent&#x27;s next great scoring effort at the moment it matters most." data-history="*Do not win yet. You have not finished noticing what was done to you.*&#10;&#10;The spectre introduces itself before anyone asks. Woe is me, it says, and the room rearranges itself around the injury. In life it was a minor courtier whose true talent was converting every consequence into persecution.&#10;&#10;Favours became debts. Criticism became cruelty. The suffering of others was tolerated only as evidence that its own had been insufficiently admired. It kept a private chronicle in which every banquet, marriage and funeral eventually became the story of a slight committed against it.&#10;&#10;Death removed the court but not the audience. The figure that wanders the Second Circle is little more than bone beneath mourning cloth, carrying a skull it alternately calls brother, judge and witness. Green tears gather in its empty mouth. They are never shed; release would imply that grief can move somewhere else.&#10;&#10;Woe Is Me does not strike. It approaches the moment before accomplishment and begins to speak in the listener&#x27;s own voice. It recalls every unseen effort, every praise given to someone else, every occasion on which courage produced no reward. An army prepared to advance pauses to ask whether it has been appreciated. A champion at the threshold of victory remembers an old humiliation and turns inward.&#10;&#10;Momentum collapses under the weight of self-attention. Balthazar deploys the spectre sparingly. Even Hell&#x27;s court finds prolonged exposure exhausting. Azael once ordered Wrath to impale it, but the lance passed through while the spectre explained at length how the attempt proved everyone had always hated it. Since then it has been kept in a chapel with no doors, from which it nevertheless escapes whenever triumph is near.&#10;&#10;Its power is not sadness. Sadness can open toward others. Woe is grievance sealed against perspective - the conviction that pain confers authority and must therefore never be allowed to heal." data-closing="" data-image="./assets/images/characters/woe.jpg">
-          <img src="./assets/images/characters/woe.jpg" alt="Woe character artwork for Deathmancer.">
-          <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
-            <strong>Woe</strong>
-            <span class="character-card__action">Open background</span>
-          </span>
-        </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Wrath, Grievous Impaler" data-commander="Balthazar" data-type="Undead" data-unit="Azael&#x27;s Favourite Lieutenant and Executioner" data-known="Executes troublesome Living units without regard for status or Soul." data-history="*Rage is wasteful. Their Sentence will be precise.*&#10;&#10;Wrath, despite its associations of unbridled anger, is known to remain perfectly still, as he balances atop his prized spear for much of the time. The moment his master, Azael designates his next victim, his ferocity and speed to act are unmatched.&#10;&#10;This surprises those who expect violence to snarl, lash or lose control. The Seventh Circle has no use for undisciplined rage. Its violence is measurable, repeated and made visceral by those holding the chain of command. Wrath is its finest lieutenant, a greater demon built not from anger&#x27;s heat but from the cool apathy that follows.&#10;&#10;His impaling lance was once the central beam of gallows used by an empire to display innumerable rebels atop its most decorated road. Such countless punishment seeped through the grain of the ashen wood that it later embodied the shape of wrath. Azael had it drawn from the ruins, cast in infernal metals and driven through the heart of the Circle&#x27;s then most obedient jailer. What rose atop the weapon was Wrath as he is now - executioner and instrument fused beyond separation.&#10;&#10;He became notorious for the Red Gardens of the Circle, where the condemned were fixed upright in rows according to offence. Wrath undertook the work with precision but no visible delight. The spectacle was so efficient it drew great admiration from Azael. Balthazar admired the economy. Each body in the correct place could instruct a thousand observers. With this, Azael named Wrath her favourite pet.&#10;&#10;In the war against Archimedes, he ignores the value others place upon a soul. Saint, scout, monarch or nameless guard - if a Living figure obstructs his master&#x27;s design, Wrath removes it. This impartiality is not justice. It is the terrible equality of a weapon that recognises only the direction in which it has been aimed.&#10;&#10;Balthazar borrows him to Azael&#x27;s evident displeasure. When no order is given, Wrath plants the lance before him and waits; fire leaking in a thin line from the base of his skull. Some infernal servants have stood beside him for days and begun confessing crimes simply to make the agony of his wait end.&#10;&#10;Yet across the long ages of war with Archimedes, one figure has learned to irk him: Dawn. She has survived organised violence, and her healing light keeps souls beyond the reach of his lance, denying him the fulfilment of Azael&#x27;s sentence. When she meets his charge, she does not appeal to the jailer inside him.&#10;&#10;Instead, she restores all those he would reduce to examples. She dissolves the purpose for which his weapon was raised and exposes him for what he is: a punishment without conviction, a weapon without a cause of its own." data-closing="" data-image="./assets/images/characters/wrath.jpg">
-          <img src="./assets/images/characters/wrath.jpg" alt="Wrath character artwork for Deathmancer.">
-          <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
-            <strong>Wrath</strong>
-            <span class="character-card__action">Open background</span>
-          </span>
-        </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Agony, Pits of Anguish" data-commander="Balthazar" data-type="Undead" data-unit="The Preserved Punishment" data-known="Prevents wounds already inflicted from being recovered." data-history="The Pits of Agony are the deepest prisons beneath the frozen plain of the Ninth Circle, reserved for souls whose betrayals were not impulsive but deliberate. Their descent begins below the point where Hell&#x27;s ordinary maps stop pretending to be useful.&#10;&#10;There is no fire. Fire would be too generous. Fire consumes, illuminates and eventually ends. Agony preserves.&#10;&#10;The damned are held in hollows of blackest ice, close enough to hear one another&#x27;s pleas and too far apart to touch. Every bargain broken for advantage, every oath twisted after trust had been given and every hand knowingly withheld is remembered by the substance around them. The injuries of the imprisoned do not close because the Pits recognise healing as a kind of revision, and revision as one more attempt to escape the record.&#10;&#10;No single torturer presides. Screams travel through channels in the ice and return to their makers in the voices of those they betrayed. Pain is not inflicted, then withdrawn. It is maintained, measured and made permanent. Even time appears reluctant to pass there, as though Chronos himself declines to count an hour that cannot become anything new.&#10;&#10;Balthazar does not summon Agony as a creature. He opens the way to it. A vertical seam appears beneath the battlefield and the cold law of the Ninth Circle rises through. For a short time the Living Realm becomes subject to that law: mercy finds no purchase, flesh refuses repair and prayer returns unanswered. Wounds remain not because the damage is too great, but because the world has been compelled to remember the act that made them.&#10;&#10;Agony has no face, weapon or triumphant voice. Spectacle would offer the comfort of an enemy. There is only the discovery that suffering can be sustained without anyone needing to enjoy it - punishment become environment, and environment made witness." data-closing="" data-image="./assets/images/characters/agony.jpg">
-          <img src="./assets/images/characters/agony.jpg" alt="Agony character artwork for Deathmancer." loading="lazy">
-          <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
+            <span class="character-card__meta">Undead</span>
             <strong>Agony</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">Pits of Anguish</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Corruption, The Proposer" data-commander="Balthazar" data-type="Undead" data-unit="Demonic Steward of Greed" data-known="" data-history="Corruption: the fourth Circle’s steward of greed and avarice. Most often he doesn’t present as a demon, but a man. It rarely takes much effort to ensnare his mark. An offer, a suggestion. A display of wealth and accumulation. Before long their deeds are unfathomable and all in the name of his proposition. Corruption gladly awaits their return to the Dead, to exact retribution twice-fold as their true reward and compensation.&#10;&#10;*Corruption does not drag you to Hell. He makes an offer.  A little influence. A little wealth. Nothing you don’t deserve…  At first, he asks so little. A favour. Your silence. It’s easy to look the other way.  And by the time you notice what you’ve become… you have too much to lose.  But death comes for rich men, too.  Beyond it, the Fourth Circle waits. And so does he.  Every gift, remembered. Every debt, repaid twice over.*" data-closing="" data-image="./assets/images/characters/corruption.jpg">
-          <img src="./assets/images/characters/corruption.jpg" alt="Corruption character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Corruption" data-type="Undead" data-unit="The Proposer"
+          data-stats="+0.4 MULT &#183; 4 ATK" data-rules="Passive: Opponents may recruit/summon for -2 cost. Each time, you gain +4 score." data-tip="Useful against opponents who need several recruits or summons to develop their host." data-flavour="The Fourth Circle&#8217;s steward wears a human face. He offers wealth and waits for the dead to return and pay what they owe."
+          data-image="./assets/images/characters/corruption.jpg">
+          <img src="./assets/images/characters/corruption.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
+            <span class="character-card__meta">Undead</span>
             <strong>Corruption</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">The Proposer</span>
           </span>
         </button>
-
-        <button class="character-card character-card--button" type="button" data-character-modal data-name="Sloth, Tyrant of Despair" data-commander="Balthazar" data-type="Undead" data-unit="The Tired King" data-known="An oppressive, immovable presence that must be endured rather than neatly defeated." data-history="Sloth is counted among Balthazar&#x27;s Undead not because he was slain, but because he ceased to be meaningfully alive while death was still waiting for him.&#10;&#10;The other Princes, Kings and tyrant-lords of Hell still burn with appetite: conquest, greed, hunger, cruelty or ambition. Their sins move them. Sloth is what remains when even desire has rotted away. His crown did not fall from his head. It settled deeper into the mire with him.&#10;&#10;He rules the Fifth Circle with perfect apathy from a throne sinking by degrees into black mud. Around him the wrathful strike, drown and rise again, mistaking their punishment for a battle that still matters. They curse the king for failing to intervene, then continue performing the violence upon which his authority depends.&#10;&#10;Where judgement is required, Sloth appoints the Circle&#x27;s most vicious demons to deliver it. They bind, tear and drown in his name, not because he inspires loyalty but because his indifference grants permission. His rule is neglect made sovereign: cruelty flourishing in the space where responsibility should have stood.&#10;&#10;Balthazar values him precisely because Sloth does not need momentum. He does not recruit, persuade or conquer. He remains. On the battlefield he becomes a dead weight in the world, an authority that persists after vitality, argument and even appetite have failed.&#10;&#10;To face Sloth is to discover that resistance can be made to feel embarrassing. Rage spends itself. Courage spends itself. Hope spends itself. The Tired King endures because despair does not need to win quickly. It needs only to remain until everyone else mistakes exhaustion for truth." data-closing="" data-image="./assets/images/characters/sloth.jpg">
-          <img src="./assets/images/characters/sloth.jpg" alt="Sloth character artwork for Deathmancer." loading="lazy">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Wrath" data-type="Undead" data-unit="Grievous Impaler"
+          data-stats="+0.4 MULT &#183; 3 ATK" data-rules="Ability: Destroy any damaged living hero" data-tip="Follow chip damage with an execution, even against a high-SOL target."
+          data-image="./assets/images/characters/wrath.jpg">
+          <img src="./assets/images/characters/wrath.jpg" alt="" loading="lazy" decoding="async">
           <span class="character-card__body">
-            <span class="character-card__meta"><span>Balthazar</span><span>Undead</span></span>
+            <span class="character-card__meta">Undead</span>
+            <strong>Wrath</strong>
+            <span class="character-card__action">Grievous Impaler</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Leecher" data-type="Undead" data-unit="Soul Stealer"
+          data-stats="+0.3 MULT &#183; 3 ATK" data-rules="Ability: Steal up to 3 score from an opponent." data-tip="Useful in a close race: the same action raises your score and lowers theirs."
+          data-image="./assets/images/characters/leecher.jpg">
+          <img src="./assets/images/characters/leecher.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead</span>
+            <strong>Leecher</strong>
+            <span class="character-card__action">Soul Stealer</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Woe Is Me" data-type="Undead" data-unit="Pitiful Spectre"
+          data-stats="+0.3 MULT &#183; 3 ATK" data-rules="Ability: Halve an opponent&#39;s scoring action on their next turn." data-tip="Use it just before an opponent is likely to make a large post."
+          data-image="./assets/images/characters/woe.jpg">
+          <img src="./assets/images/characters/woe.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead</span>
+            <strong>Woe Is Me</strong>
+            <span class="character-card__action">Pitiful Spectre</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Sloth" data-type="Undead" data-unit="Tyrant of Despair"
+          data-stats="+0.5 MULT &#183; 5 ATK" data-rules="Passive: Cannot be removed from play" data-tip="A durable source of ATK and MULT when exile would threaten other Undead."
+          data-image="./assets/images/characters/sloth.jpg">
+          <img src="./assets/images/characters/sloth.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead</span>
             <strong>Sloth</strong>
-            <span class="character-card__action">Open background</span>
+            <span class="character-card__action">Tyrant of Despair</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Grief" data-type="Undead" data-unit="Anguished Lover"
+          data-stats="+0.3 MULT &#183; 2 ATK" data-rules="Ability: Sacrifice Grief&#39;s MULT to Soul Link one Living unit, preventing death." data-tip="Trade multiplier for protection when a particular Hero is central to your scoring."
+          data-image="./assets/images/characters/grief.jpg">
+          <img src="./assets/images/characters/grief.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead</span>
+            <strong>Grief</strong>
+            <span class="character-card__action">Anguished Lover</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Abyss" data-type="Undead" data-unit="Herald of Dark"
+          data-stats="+0.3 MULT &#183; 3 ATK" data-rules="Passive: +0.3 MULT while an opponent has 3 or more Undead." data-tip="Bring it out against a player committed to a large Undead host."
+          data-image="./assets/images/characters/abyss.jpg">
+          <img src="./assets/images/characters/abyss.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead</span>
+            <strong>Abyss</strong>
+            <span class="character-card__action">Herald of Dark</span>
           </span>
         </button>
       </div>
@@ -293,23 +321,17 @@
   </main>
 
   <dialog class="character-modal" data-character-dialog aria-labelledby="character-dialog-title">
-    <button class="character-modal__close" type="button" aria-label="Close character background" data-character-close>&times;</button>
+    <button class="character-modal__close" type="button" aria-label="Close character details" data-character-close>&times;</button>
     <div class="character-modal__layout">
-      <img data-character-image src="./assets/images/card-placeholder-undead.svg" alt="">
+      <img data-character-image src="./assets/images/card-placeholder-living.svg" alt="">
       <div class="character-modal__copy">
-        <div class="character-card__meta">
-          <span data-character-commander></span>
-          <span data-character-type></span>
-        </div>
+        <div class="character-card__meta"><span data-character-type></span></div>
         <h2 id="character-dialog-title" data-character-title></h2>
-        <div class="character-modal__unit" data-character-unit-panel>
-          <span>Unit Role</span>
-          <p data-character-unit></p>
-        </div>
-        <p><strong>Known for:</strong> <span data-character-known></span></p>
-        <p><strong>History:</strong></p>
-        <p data-character-history></p>
-        <p data-character-closing></p>
+        <p class="character-modal__subtitle" data-character-unit></p>
+        <p class="character-modal__flavour" hidden><em data-character-flavour></em></p>
+        <p class="character-modal__stats" data-character-stats></p>
+        <p data-character-rules></p>
+        <p data-character-tip></p>
       </div>
     </div>
   </dialog>
@@ -319,6 +341,6 @@
     <a href="#top">Back to top</a>
   </footer>
 
-  <script src="./script.js?v=0.9.1"></script>
+  <script src="./script.js?v=20261217"></script>
 </body>
 </html>

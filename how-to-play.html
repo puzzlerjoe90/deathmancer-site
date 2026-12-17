@@ -31,7 +31,7 @@
     content="Deathmancer card motion previews and upcoming video guides for setup, turns, scoring, multipliers, and Commander decisions."
   >
   <meta name="twitter:image" content="https://deathmancer.com/assets/images/grief.jpg">
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=20261217">
   <script src="./newsletter.js?v=1" defer></script>
 </head>
 <body class="scorekeeper-page">
@@ -49,9 +49,7 @@
     </button>
 
     <nav class="site-nav" id="site-nav" data-nav>
-      <a href="./index.html#what">What is Deathmancer?</a>
-      <a href="./index.html#play">How it plays</a>
-      <a href="./index.html#commanders">Commanders</a>
+      <a href="./index.html">Home</a>
       <a href="./characters.html">Characters</a>
       <a href="./index.html#rulebook">Rulebook</a>
       <a href="./scorekeeper.html">Scorekeeper</a>
@@ -61,13 +59,31 @@
   <main class="video-page">
     <section class="video-hero">
       <p class="eyebrow">Video / Media</p>
-      <h1>Learn to play Deathmancer.</h1>
+      <h1>Deathmancer Videos</h1>
       <p class="hero__lede">
-        Watch the How-to-Play guide, meet the game, and see Balthazar's card brought to life.
+        See what's inside the physical box, watch The Two Realms announcement or learn the rules.
       </p>
     </section>
 
     <section class="video-grid" aria-label="Deathmancer video and media">
+      <article class="video-card" id="unboxing">
+        <div class="video-card__media video-card__media--landscape">
+          <iframe src="https://www.youtube-nocookie.com/embed/eP25w-4yQ6w" title="Deathmancer Unboxing" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h2>Deathmancer Unboxing</h2>
+        <p>A first look inside the physical game box.</p>
+        <a class="button button--ghost" href="https://www.youtube.com/watch?v=eP25w-4yQ6w">Watch on YouTube</a>
+      </article>
+
+      <article class="video-card" id="announcement">
+        <div class="video-card__media video-card__media--landscape">
+          <iframe src="https://www.youtube-nocookie.com/embed/-lzdLtUzCQI" title="Deathmancer: The Two Realms Announcement Trailer" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <h2>The Two Realms Announcement</h2>
+        <p>The trailer for Deathmancer's digital edition on iOS and Android.</p>
+        <a class="button button--ghost" href="https://www.youtube.com/watch?v=-lzdLtUzCQI">Watch on YouTube</a>
+      </article>
+
       <article class="video-card video-card--featured">
         <div class="video-card__media">
           <video
@@ -137,6 +153,6 @@
     <a href="./index.html">Back to home</a>
   </footer>
 
-  <script src="./script.js?v=0.9.1"></script>
+  <script src="./script.js?v=20261217"></script>
 </body>
 </html>
