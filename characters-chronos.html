@@ -57,7 +57,7 @@
     </nav>
   </header>
 
-  <main class="character-page commander-preview" id="top">
+  <main class="character-page" id="top">
     <section class="character-page-hero" aria-labelledby="commander-title">
       <div>
       <p class="eyebrow">Commander of Time</p>
@@ -65,31 +65,296 @@
       <p class="hero__lede">Chronos is the master of time. His units scale in power as the rounds progress, or gain bonus perks depending on the timing of play.</p>
       <dl class="commander-preview__abilities">
         <div>
-          <dt>Freeze Time</dt>
+          <dt>The Unspent Hour</dt>
           <dd>Once per game, cancel the opposing action that would kill Living Chronos.</dd>
         </div>
         <div>
-          <dt>The Seventh Round</dt>
-          <dd>If neither player has reached 100 score after six rounds, Chronos can create a seventh round with initiative.</dd>
+          <dt>The Seventh Hour</dt>
+          <dd>If Chronos is Dead and nobody has reached 100 Score by the end of Round 6, he takes Initiative in Round 7.</dd>
         </div>
       </dl>
-      <p>Glen Holman is drafting the deck artwork. This is the current portrait from the mobile collection.</p>
+      <p>Glen Holman has finished both faces of Chronos and the two Time Travellers, Ante and Rursus. The rest of the deck is shown in draft as the artwork goes through final production.</p>
       <div class="hero__actions">
         <a class="button button--primary" href="./characters.html">All Commanders</a>
         <a class="button button--ghost" href="./characters-gatekeeper.html">The Gatekeeper</a>
       </div>
       </div>
       <figure class="character-page-hero__media">
-        <img src="./assets/images/characters/chronos-temp.jpg" alt="Current Chronos portrait from the digital game.">
+        <img src="./assets/images/characters/chronos/chronos-living.jpg" alt="Living Chronos holding a pocket watch to his eye, by Glen Holman.">
       </figure>
     </section>
+
+    <section class="character-commander" aria-labelledby="chronos-0">
+      <div class="section__heading"><h2 id="chronos-0">Commander</h2></div>
+      <div class="character-grid">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Chronos" data-type="Living Commander" data-unit="The Ageless"
+          data-stats="9 SOL &#183; 8 POW" data-rules="Once per game, automatically cancel the entire opposing Action that would kill Living Chronos. That Action is still spent." data-tip="Final artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/chronos-living.jpg">
+          <img src="./assets/images/characters/chronos/chronos-living.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Commander &#183; Final artwork</span>
+            <strong>Chronos</strong>
+            <span class="character-card__action">The Ageless</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Chronos" data-type="Undead Commander" data-unit="The Lost Hour"
+          data-stats="4 POW &#183; +0.4 MULT" data-rules="If nobody reaches 100 after Round 6, play Round 7 with Chronos holding initiative." data-tip="Final artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/chronos-undead.jpg">
+          <img src="./assets/images/characters/chronos/chronos-undead.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead Commander &#183; Final artwork</span>
+            <strong>Chronos</strong>
+            <span class="character-card__action">The Lost Hour</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="character-commander" aria-labelledby="chronos-1">
+      <div class="section__heading"><h2 id="chronos-1">Living Heroes</h2></div>
+      <div class="character-grid">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Ante" data-type="Living Hero" data-unit="Time Traveller"
+          data-stats="4 SOL &#183; 4 POW" data-rules="Passive: While your Chronos is Living, gain +2 POW." data-tip="Final artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/ante.jpg">
+          <img src="./assets/images/characters/chronos/ante.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Final artwork</span>
+            <strong>Ante</strong>
+            <span class="character-card__action">Time Traveller</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Rursus" data-type="Living Hero" data-unit="Time Traveller"
+          data-stats="4 SOL &#183; 4 POW" data-rules="Passive: While your Chronos is Dead, gain +2 POW." data-tip="Final artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/rursus.jpg">
+          <img src="./assets/images/characters/chronos/rursus.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Final artwork</span>
+            <strong>Rursus</strong>
+            <span class="character-card__action">Time Traveller</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Growth" data-type="Living Hero" data-unit="Abundance"
+          data-stats="5 SOL &#183; 3 POW" data-rules="Passive: Gain +1 POW at every subsequent Round start." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/growth.jpg">
+          <img src="./assets/images/characters/chronos/growth.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Growth</strong>
+            <span class="character-card__action">Abundance</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Clanus" data-type="Living Hero" data-unit="Creature Clock"
+          data-stats="9 SOL &#183; 4 POW" data-rules="On Recruit: permanently gain POW equal to the current Round number." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/clanus.jpg">
+          <img src="./assets/images/characters/chronos/clanus.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Clanus</strong>
+            <span class="character-card__action">Creature Clock</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Loss" data-type="Living Hero" data-unit="Aching Memories"
+          data-stats="2 SOL &#183; 2 POW" data-rules="On Recruit: draw 1 card, or 2 from Round 5 onwards." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/loss.jpg">
+          <img src="./assets/images/characters/chronos/loss.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Loss</strong>
+            <span class="character-card__action">Aching Memories</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Decay" data-type="Living Hero" data-unit="The End"
+          data-stats="1 SOL &#183; 1 POW" data-rules="Passive: during Rounds 6 and 7, gain +5 POW and reduce all other Living Heroes by 1 POW." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/decay.jpg">
+          <img src="./assets/images/characters/chronos/decay.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Decay</strong>
+            <span class="character-card__action">The End</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Sandman" data-type="Living Hero" data-unit="Keeper of Minds"
+          data-stats="5 SOL &#183; 5 POW" data-rules="On Recruit: return any card from any discard pile to your hand." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/sandman.jpg">
+          <img src="./assets/images/characters/chronos/sandman.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Sandman</strong>
+            <span class="character-card__action">Keeper of Minds</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Aurora" data-type="Living Hero" data-unit="The Dawn"
+          data-stats="6 SOL &#183; 4 POW" data-rules="On Recruit: activate another unit's On Recruit effect or Ability. Pay any required costs. Cannot copy passives." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/aurora.jpg">
+          <img src="./assets/images/characters/chronos/aurora.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Aurora</strong>
+            <span class="character-card__action">The Dawn</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Cataclysm" data-type="Living Hero" data-unit="Inevitable Ending"
+          data-stats="5 SOL &#183; 3 POW" data-rules="On Recruit: all other Living units, including Living Commanders, have 0 POW until the next Round." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/cataclysm.jpg">
+          <img src="./assets/images/characters/chronos/cataclysm.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Cataclysm</strong>
+            <span class="character-card__action">Inevitable Ending</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Peace" data-type="Living Hero" data-unit="Endless Light &amp; Dark"
+          data-stats="6 SOL &#183; 6 POW" data-rules="The place between dreams." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/peace.jpg">
+          <img src="./assets/images/characters/chronos/peace.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Living Hero &#183; Draft artwork</span>
+            <strong>Peace</strong>
+            <span class="character-card__action">Endless Light &amp; Dark</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="character-commander" aria-labelledby="chronos-2">
+      <div class="section__heading"><h2 id="chronos-2">Undead</h2></div>
+      <div class="character-grid">
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Eternity" data-type="Auto-Summon" data-unit="Unending Pendulum"
+          data-stats="2 ATK &#183; +0.2 MULT" data-rules="Passive: Gain +0.1 MULT at every subsequent Round start. Ability: all opponents lose 2 score." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/eternity-pendulum.jpg">
+          <img src="./assets/images/characters/chronos/eternity-pendulum.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Auto-Summon &#183; Draft artwork</span>
+            <strong>Eternity</strong>
+            <span class="character-card__action">Unending Pendulum</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Eons" data-type="Undead" data-unit="Eternal"
+          data-stats="2 ATK &#183; +0.2 MULT" data-rules="Ability: apply +0.5 MULT until the end of your next Living action." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/eons.jpg">
+          <img src="./assets/images/characters/chronos/eons.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Eons</strong>
+            <span class="character-card__action">Eternal</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Past" data-type="Undead" data-unit="Present and Future"
+          data-stats="3 ATK &#183; +0.3 MULT" data-rules="Ability: you may deal 3 damage to your Living Chronos. If you do, permanently gain +0.3 MULT." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/past-present-and-future.jpg">
+          <img src="./assets/images/characters/chronos/past-present-and-future.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Past</strong>
+            <span class="character-card__action">Present and Future</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Nucleus" data-type="Undead" data-unit="Reborn"
+          data-stats="1 ATK &#183; +0.1 MULT" data-rules="On Summon: gain one additional Undead action this Round." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/nucleus.jpg">
+          <img src="./assets/images/characters/chronos/nucleus.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Nucleus</strong>
+            <span class="character-card__action">Reborn</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Plague Times" data-type="Undead" data-unit="The Withering"
+          data-stats="5 ATK &#183; +0.2 MULT" data-rules="Ability: deal damage equal to this Round number to all opponents' Living." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/plague-times.jpg">
+          <img src="./assets/images/characters/chronos/plague-times.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Plague Times</strong>
+            <span class="character-card__action">The Withering</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Doom" data-type="Undead" data-unit="Foretold"
+          data-stats="2 ATK &#183; +0.2 MULT" data-rules="Ability: reduce ALL opponents' total POW on their next turn by this Round number." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/doom.jpg">
+          <img src="./assets/images/characters/chronos/doom.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Doom</strong>
+            <span class="character-card__action">Foretold</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="Hypnost" data-type="Undead" data-unit="Keeper of Dreams"
+          data-stats="3 ATK &#183; +0.3 MULT" data-rules="Ability: choose a Living unit. Next Round it cannot be damaged, but contributes 0 POW." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/hypnost.jpg">
+          <img src="./assets/images/characters/chronos/hypnost.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>Hypnost</strong>
+            <span class="character-card__action">Keeper of Dreams</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="The Foreteller" data-type="Undead" data-unit="Mad Dictator"
+          data-stats="5 ATK &#183; +0.1 MULT" data-rules="Ability: choose the die roll next Round." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/the-foreteller.jpg">
+          <img src="./assets/images/characters/chronos/the-foreteller.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>The Foreteller</strong>
+            <span class="character-card__action">Mad Dictator</span>
+          </span>
+        </button>
+        <button class="character-card character-card--button" type="button"
+          data-character-modal data-name="War" data-type="Undead" data-unit="Age of Ruin"
+          data-stats="3 ATK &#183; +0.3 MULT" data-rules="Passive: Gain +1 ATK at the beginning of each new Round after entering play." data-tip="Draft artwork by Glen Holman."
+          data-image="./assets/images/characters/chronos/war-age-of-ruin.jpg">
+          <img src="./assets/images/characters/chronos/war-age-of-ruin.jpg" alt="" loading="lazy" decoding="async">
+          <span class="character-card__body">
+            <span class="character-card__meta">Undead &#183; Draft artwork</span>
+            <strong>War</strong>
+            <span class="character-card__action">Age of Ruin</span>
+          </span>
+        </button>
+      </div>
+    </section>
   </main>
+
+  <dialog class="character-modal" data-character-dialog aria-labelledby="character-dialog-title">
+    <button class="character-modal__close" type="button" aria-label="Close character details" data-character-close>&times;</button>
+    <div class="character-modal__layout">
+      <img data-character-image src="./assets/images/card-placeholder-living.svg" alt="">
+      <div class="character-modal__copy">
+        <div class="character-card__meta"><span data-character-type></span></div>
+        <h2 id="character-dialog-title" data-character-title></h2>
+        <p class="character-modal__subtitle" data-character-unit></p>
+        <p class="character-modal__flavour" hidden><em data-character-flavour></em></p>
+        <p class="character-modal__stats" data-character-stats></p>
+        <p data-character-rules></p>
+        <p data-character-tip></p>
+      </div>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <p>Deathmancer &copy; 2026 Joe Green. All rights reserved. Illustrations &copy; Glen Holman. Contact: <a href="mailto:contact@deathmancer.com">contact@deathmancer.com</a>.</p>
     <a href="#top">Back to top</a>
   </footer>
 
-  <script src="./script.js?v=20261217"></script>
+  <script src="./script.js?v=20261227"></script>
 </body>
 </html>

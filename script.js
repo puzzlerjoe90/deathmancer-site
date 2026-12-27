@@ -157,7 +157,7 @@ if (scorekeeper) {
   const commanders = {
     archimedes: {name:'Archimedes',score:12,atk:6,icon:'archimedes-living.jpg'},
     balthazar: {name:'Balthazar',score:8,atk:5,icon:'balthazar-living.jpg'},
-    chronos: {name:'Chronos',score:10,atk:8,icon:'chronos-temp.jpg'},
+    chronos: {name:'Chronos',score:10,atk:8,icon:'chronos/chronos-living.jpg'},
     gatekeeper: {name:'Gatekeeper',score:6,atk:3,icon:'the-gatekeeper.jpg'},
   };
   const commanderIcons = [
